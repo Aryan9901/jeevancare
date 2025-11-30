@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "ആരോഗ്യ കണക്ട്",
+    "tagline": "ഗ്രാമീണ ആരോഗ്യത്തെ നഗര വിദഗ്ധതയുമായി ബന്ധിപ്പിക്കുന്നു"
+  },
+  "navigation": {
+    "dashboard": "ഡാഷ്‌ബോർഡ്",
+    "appointments": "അപ്പോയിന്റ്‌മെന്റുകൾ",
+    "healthRecords": "ആരോഗ്യ രേഖകൾ",
+    "prescriptions": "കുറിപ്പടികൾ",
+    "profile": "പ്രൊഫൈൽ",
+    "logout": "ലോഗൗട്ട്"
+  },
+  "common": {
+    "welcome": "സ്വാഗതം",
+    "loading": "ലോഡ് ചെയ്യുന്നു...",
+    "error": "പിശക്",
+    "success": "വിജയം",
+    "save": "സംരക്ഷിക്കുക",
+    "cancel": "റദ്ദാക്കുക",
+    "delete": "ഇല്ലാതാക്കുക",
+    "edit": "എഡിറ്റ് ചെയ്യുക",
+    "view": "കാണുക",
+    "download": "ഡൗൺലോഡ് ചെയ്യുക",
+    "upload": "അപ്‌ലോഡ് ചെയ്യുക",
+    "search": "തിരയുക",
+    "filter": "ഫിൽട്ടർ",
+    "close": "അടയ്ക്കുക",
+    "confirm": "സ്ഥിരീകരിക്കുക",
+    "back": "പിന്നോട്ട്",
+    "next": "അടുത്തത്",
+    "submit": "സമർപ്പിക്കുക",
+    "select": "തിരഞ്ഞെടുക്കുക",
+    "selectLanguage": "ഭാഷ തിരഞ്ഞെടുക്കുക",
+    "language": "ഭാഷ",
+    "date": "തീയതി",
+    "time": "സമയം",
+    "status": "നില",
+    "actions": "പ്രവർത്തനങ്ങൾ",
+    "noData": "ഡാറ്റ ലഭ്യമല്ല",
+    "comingSoon": "ഉടൻ വരുന്നു"
+  },
+  "dashboard": {
+    "title": "രോഗി ഡാഷ്‌ബോർഡ്",
+    "upcomingAppointments": "വരാനിരിക്കുന്ന അപ്പോയിന്റ്‌മെന്റുകൾ",
+    "recentConsultations": "സമീപകാല കൺസൾട്ടേഷനുകൾ",
+    "healthTips": "ആരോഗ്യ നുറുങ്ങുകൾ",
+    "quickActions": "പെട്ടെന്നുള്ള പ്രവർത്തനങ്ങൾ"
+  },
+  "appointments": {
+    "title": "എന്റെ അപ്പോയിന്റ്‌മെന്റുകൾ",
+    "bookAppointment": "അപ്പോയിന്റ്‌മെന്റ് ബുക്ക് ചെയ്യുക",
+    "scheduled": "ഷെഡ്യൂൾ ചെയ്തു",
+    "completed": "പൂർത്തിയായി",
+    "cancelled": "റദ്ദാക്കി",
+    "noAppointments": "അപ്പോയിന്റ്‌മെന്റുകൾ കണ്ടെത്തിയില്ല"
+  },
+  "healthRecords": {
+    "title": "ആരോഗ്യ രേഖകൾ",
+    "uploadDocument": "രേഖ അപ്‌ലോഡ് ചെയ്യുക",
+    "viewTimeline": "ടൈംലൈൻ കാണുക",
+    "noRecords": "ആരോഗ്യ രേഖകൾ കണ്ടെത്തിയില്ല"
+  },
+  "prescriptions": {
+    "title": "എന്റെ കുറിപ്പടികൾ",
+    "viewPrescription": "കുറിപ്പടി കാണുക",
+    "downloadPrescription": "കുറിപ്പടി ഡൗൺലോഡ് ചെയ്യുക",
+    "noPrescriptions": "കുറിപ്പടികൾ കണ്ടെത്തിയില്ല"
+  },
+  "profile": {
+    "title": "എന്റെ പ്രൊഫൈൽ",
+    "personalInfo": "വ്യക്തിഗത വിവരങ്ങൾ",
+    "contactInfo": "ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ",
+    "languagePreference": "ഭാഷാ മുൻഗണന",
+    "updateProfile": "പ്രൊഫൈൽ അപ്ഡേറ്റ് ചെയ്യുക"
+  },
+  "footer": {
+    "copyright": "© 2025 ആരോഗ്യ കണക്ട്. എല്ലാ അവകാശങ്ങളും സംരക്ഷിതം.",
+    "privacy": "സ്വകാര്യതാ നയം",
+    "terms": "സേവന നിബന്ധനകൾ",
+    "contact": "ഞങ്ങളെ ബന്ധപ്പെടുക"
+  }
+}

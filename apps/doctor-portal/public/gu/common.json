@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "આરોગ્ય કનેક્ટ",
+    "tagline": "ગ્રામીણ આરોગ્યને શહેરી નિષ્ણાતો સાથે જોડવું"
+  },
+  "navigation": {
+    "dashboard": "ડેશબોર્ડ",
+    "appointments": "મુલાકાતો",
+    "healthRecords": "આરોગ્ય રેકોર્ડ્સ",
+    "prescriptions": "પ્રિસ્ક્રિપ્શન્સ",
+    "profile": "પ્રોફાઇલ",
+    "logout": "લૉગઆઉટ"
+  },
+  "common": {
+    "welcome": "સ્વાગત છે",
+    "loading": "લોડ થઈ રહ્યું છે...",
+    "error": "ભૂલ",
+    "success": "સફળતા",
+    "save": "સાચવો",
+    "cancel": "રદ કરો",
+    "delete": "કાઢી નાખો",
+    "edit": "સંપાદિત કરો",
+    "view": "જુઓ",
+    "download": "ડાઉનલોડ કરો",
+    "upload": "અપલોડ કરો",
+    "search": "શોધો",
+    "filter": "ફિલ્ટર",
+    "close": "બંધ કરો",
+    "confirm": "પુષ્ટિ કરો",
+    "back": "પાછળ",
+    "next": "આગળ",
+    "submit": "સબમિટ કરો",
+    "select": "પસંદ કરો",
+    "selectLanguage": "ભાષા પસંદ કરો",
+    "language": "ભાષા",
+    "date": "તારીખ",
+    "time": "સમય",
+    "status": "સ્થિતિ",
+    "actions": "ક્રિયાઓ",
+    "noData": "કોઈ ડેટા ઉપલબ્ધ નથી",
+    "comingSoon": "ટૂંક સમયમાં આવી રહ્યું છે"
+  },
+  "dashboard": {
+    "title": "દર્દી ડેશબોર્ડ",
+    "upcomingAppointments": "આગામી મુલાકાતો",
+    "recentConsultations": "તાજેતરના પરામર્શ",
+    "healthTips": "આરોગ્ય ટિપ્સ",
+    "quickActions": "ઝડપી ક્રિયાઓ"
+  },
+  "appointments": {
+    "title": "મારી મુલાકાતો",
+    "bookAppointment": "મુલાકાત બુક કરો",
+    "scheduled": "સુનિશ્ચિત",
+    "completed": "પૂર્ણ",
+    "cancelled": "રદ",
+    "noAppointments": "કોઈ મુલાકાતો મળી નથી"
+  },
+  "healthRecords": {
+    "title": "આરોગ્ય રેકોર્ડ્સ",
+    "uploadDocument": "દસ્તાવેજ અપલોડ કરો",
+    "viewTimeline": "ટાઇમલાઇન જુઓ",
+    "noRecords": "કોઈ આરોગ્ય રેકોર્ડ્સ મળ્યા નથી"
+  },
+  "prescriptions": {
+    "title": "મારા પ્રિસ્ક્રિપ્શન્સ",
+    "viewPrescription": "પ્રિસ્ક્રિપ્શન જુઓ",
+    "downloadPrescription": "પ્રિસ્ક્રિપ્શન ડાઉનલોડ કરો",
+    "noPrescriptions": "કોઈ પ્રિસ્ક્રિપ્શન્સ મળ્યા નથી"
+  },
+  "profile": {
+    "title": "મારી પ્રોફાઇલ",
+    "personalInfo": "વ્યક્તિગત માહિતી",
+    "contactInfo": "સંપર્ક માહિતી",
+    "languagePreference": "ભાષા પસંદગી",
+    "updateProfile": "પ્રોફાઇલ અપડેટ કરો"
+  },
+  "footer": {
+    "copyright": "© 2025 આરોગ્ય કનેક્ટ. બધા અધિકારો અનામત.",
+    "privacy": "ગોપનીયતા નીતિ",
+    "terms": "સેવાની શરતો",
+    "contact": "અમારો સંપર્ક કરો"
+  }
+}

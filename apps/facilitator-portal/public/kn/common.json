@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "ಆರೋಗ್ಯ ಕನೆಕ್ಟ್",
+    "tagline": "ಗ್ರಾಮೀಣ ಆರೋಗ್ಯವನ್ನು ನಗರ ಪರಿಣತಿಯೊಂದಿಗೆ ಸಂಪರ್ಕಿಸುವುದು"
+  },
+  "navigation": {
+    "dashboard": "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "appointments": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳು",
+    "healthRecords": "ಆರೋಗ್ಯ ದಾಖಲೆಗಳು",
+    "prescriptions": "ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳು",
+    "profile": "ಪ್ರೊಫೈಲ್",
+    "logout": "ಲಾಗ್‌ಔಟ್"
+  },
+  "common": {
+    "welcome": "ಸ್ವಾಗತ",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "error": "ದೋಷ",
+    "success": "ಯಶಸ್ಸು",
+    "save": "ಉಳಿಸಿ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "delete": "ಅಳಿಸಿ",
+    "edit": "ಸಂಪಾದಿಸಿ",
+    "view": "ವೀಕ್ಷಿಸಿ",
+    "download": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "upload": "ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "search": "ಹುಡುಕಿ",
+    "filter": "ಫಿಲ್ಟರ್",
+    "close": "ಮುಚ್ಚಿ",
+    "confirm": "ದೃಢೀಕರಿಸಿ",
+    "back": "ಹಿಂದೆ",
+    "next": "ಮುಂದೆ",
+    "submit": "ಸಲ್ಲಿಸಿ",
+    "select": "ಆಯ್ಕೆಮಾಡಿ",
+    "selectLanguage": "ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+    "language": "ಭಾಷೆ",
+    "date": "ದಿನಾಂಕ",
+    "time": "ಸಮಯ",
+    "status": "ಸ್ಥಿತಿ",
+    "actions": "ಕ್ರಿಯೆಗಳು",
+    "noData": "ಯಾವುದೇ ಡೇಟಾ ಲಭ್ಯವಿಲ್ಲ",
+    "comingSoon": "ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ"
+  },
+  "dashboard": {
+    "title": "ರೋಗಿ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+    "upcomingAppointments": "ಮುಂಬರುವ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳು",
+    "recentConsultations": "ಇತ್ತೀಚಿನ ಸಮಾಲೋಚನೆಗಳು",
+    "healthTips": "ಆರೋಗ್ಯ ಸಲಹೆಗಳು",
+    "quickActions": "ತ್ವರಿತ ಕ್ರಿಯೆಗಳು"
+  },
+  "appointments": {
+    "title": "ನನ್ನ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳು",
+    "bookAppointment": "ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಬುಕ್ ಮಾಡಿ",
+    "scheduled": "ನಿಗದಿಪಡಿಸಲಾಗಿದೆ",
+    "completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+    "cancelled": "ರದ್ದುಗೊಳಿಸಲಾಗಿದೆ",
+    "noAppointments": "ಯಾವುದೇ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ"
+  },
+  "healthRecords": {
+    "title": "ಆರೋಗ್ಯ ದಾಖಲೆಗಳು",
+    "uploadDocument": "ದಾಖಲೆಯನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ",
+    "viewTimeline": "ಟೈಮ್‌ಲೈನ್ ವೀಕ್ಷಿಸಿ",
+    "noRecords": "ಯಾವುದೇ ಆರೋಗ್ಯ ದಾಖಲೆಗಳು ಕಂಡುಬಂದಿಲ್ಲ"
+  },
+  "prescriptions": {
+    "title": "ನನ್ನ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳು",
+    "viewPrescription": "ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ವೀಕ್ಷಿಸಿ",
+    "downloadPrescription": "ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ",
+    "noPrescriptions": "ಯಾವುದೇ ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ"
+  },
+  "profile": {
+    "title": "ನನ್ನ ಪ್ರೊಫೈಲ್",
+    "personalInfo": "ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ",
+    "contactInfo": "ಸಂಪರ್ಕ ಮಾಹಿತಿ",
+    "languagePreference": "ಭಾಷಾ ಆದ್ಯತೆ",
+    "updateProfile": "ಪ್ರೊಫೈಲ್ ನವೀಕರಿಸಿ"
+  },
+  "footer": {
+    "copyright": "© 2025 ಆರೋಗ್ಯ ಕನೆಕ್ಟ್. ಎಲ್ಲಾ ಹಕ್ಕುಗಳನ್ನು ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ.",
+    "privacy": "ಗೌಪ್ಯತಾ ನೀತಿ",
+    "terms": "ಸೇವಾ ನಿಯಮಗಳು",
+    "contact": "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "আরোগ্য কানেক্ট",
+    "tagline": "গ্রামীণ স্বাস্থ্যকে শহুরে দক্ষতার সাথে সংযুক্ত করা"
+  },
+  "navigation": {
+    "dashboard": "ড্যাশবোর্ড",
+    "appointments": "অ্যাপয়েন্টমেন্ট",
+    "healthRecords": "স্বাস্থ্য রেকর্ড",
+    "prescriptions": "প্রেসক্রিপশন",
+    "profile": "প্রোফাইল",
+    "logout": "লগআউট"
+  },
+  "common": {
+    "welcome": "স্বাগতম",
+    "loading": "লোড হচ্ছে...",
+    "error": "ত্রুটি",
+    "success": "সফলতা",
+    "save": "সংরক্ষণ করুন",
+    "cancel": "বাতিল করুন",
+    "delete": "মুছুন",
+    "edit": "সম্পাদনা করুন",
+    "view": "দেখুন",
+    "download": "ডাউনলোড করুন",
+    "upload": "আপলোড করুন",
+    "search": "অনুসন্ধান করুন",
+    "filter": "ফিল্টার",
+    "close": "বন্ধ করুন",
+    "confirm": "নিশ্চিত করুন",
+    "back": "পিছনে",
+    "next": "পরবর্তী",
+    "submit": "জমা দিন",
+    "select": "নির্বাচন করুন",
+    "selectLanguage": "ভাষা নির্বাচন করুন",
+    "language": "ভাষা",
+    "date": "তারিখ",
+    "time": "সময়",
+    "status": "অবস্থা",
+    "actions": "কর্ম",
+    "noData": "কোনো ডেটা উপলব্ধ নেই",
+    "comingSoon": "শীঘ্রই আসছে"
+  },
+  "dashboard": {
+    "title": "রোগীর ড্যাশবোর্ড",
+    "upcomingAppointments": "আসন্ন অ্যাপয়েন্টমেন্ট",
+    "recentConsultations": "সাম্প্রতিক পরামর্শ",
+    "healthTips": "স্বাস্থ্য টিপস",
+    "quickActions": "দ্রুত কর্ম"
+  },
+  "appointments": {
+    "title": "আমার অ্যাপয়েন্টমেন্ট",
+    "bookAppointment": "অ্যাপয়েন্টমেন্ট বুক করুন",
+    "scheduled": "নির্ধারিত",
+    "completed": "সম্পন্ন",
+    "cancelled": "বাতিল",
+    "noAppointments": "কোনো অ্যাপয়েন্টমেন্ট পাওয়া যায়নি"
+  },
+  "healthRecords": {
+    "title": "স্বাস্থ্য রেকর্ড",
+    "uploadDocument": "নথি আপলোড করুন",
+    "viewTimeline": "টাইমলাইন দেখুন",
+    "noRecords": "কোনো স্বাস্থ্য রেকর্ড পাওয়া যায়নি"
+  },
+  "prescriptions": {
+    "title": "আমার প্রেসক্রিপশন",
+    "viewPrescription": "প্রেসক্রিপশন দেখুন",
+    "downloadPrescription": "প্রেসক্রিপশন ডাউনলোড করুন",
+    "noPrescriptions": "কোনো প্রেসক্রিপশন পাওয়া যায়নি"
+  },
+  "profile": {
+    "title": "আমার প্রোফাইল",
+    "personalInfo": "ব্যক্তিগত তথ্য",
+    "contactInfo": "যোগাযোগের তথ্য",
+    "languagePreference": "ভাষা পছন্দ",
+    "updateProfile": "প্রোফাইল আপডেট করুন"
+  },
+  "footer": {
+    "copyright": "© 2025 আরোগ্য কানেক্ট। সর্বস্বত্ব সংরক্ষিত।",
+    "privacy": "গোপনীয়তা নীতি",
+    "terms": "সেবার শর্তাবলী",
+    "contact": "আমাদের সাথে যোগাযোগ করুন"
+  }
+}

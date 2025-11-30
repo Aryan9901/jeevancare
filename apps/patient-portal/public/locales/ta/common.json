@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "ஆரோக்ய கனெக்ட்",
+    "tagline": "கிராமப்புற சுகாதாரத்தை நகர்ப்புற நிபுணத்துவத்துடன் இணைத்தல்"
+  },
+  "navigation": {
+    "dashboard": "டாஷ்போர்டு",
+    "appointments": "சந்திப்புகள்",
+    "healthRecords": "சுகாதார பதிவுகள்",
+    "prescriptions": "மருந்துச் சீட்டுகள்",
+    "profile": "சுயவிவரம்",
+    "logout": "வெளியேறு"
+  },
+  "common": {
+    "welcome": "வரவேற்கிறோம்",
+    "loading": "ஏற்றுகிறது...",
+    "error": "பிழை",
+    "success": "வெற்றி",
+    "save": "சேமி",
+    "cancel": "ரத்து செய்",
+    "delete": "நீக்கு",
+    "edit": "திருத்து",
+    "view": "பார்",
+    "download": "பதிவிறக்கு",
+    "upload": "பதிவேற்று",
+    "search": "தேடு",
+    "filter": "வடிகட்டு",
+    "close": "மூடு",
+    "confirm": "உறுதிப்படுத்து",
+    "back": "பின்",
+    "next": "அடுத்து",
+    "submit": "சமர்ப்பி",
+    "select": "தேர்ந்தெடு",
+    "selectLanguage": "மொழியைத் தேர்ந்தெடுக்கவும்",
+    "language": "மொழி",
+    "date": "தேதி",
+    "time": "நேரம்",
+    "status": "நிலை",
+    "actions": "செயல்கள்",
+    "noData": "தரவு இல்லை",
+    "comingSoon": "விரைவில் வருகிறது"
+  },
+  "dashboard": {
+    "title": "நோயாளி டாஷ்போர்டு",
+    "upcomingAppointments": "வரவிருக்கும் சந்திப்புகள்",
+    "recentConsultations": "சமீபத்திய ஆலோசனைகள்",
+    "healthTips": "சுகாதார குறிப்புகள்",
+    "quickActions": "விரைவு செயல்கள்"
+  },
+  "appointments": {
+    "title": "எனது சந்திப்புகள்",
+    "bookAppointment": "சந்திப்பு பதிவு செய்",
+    "scheduled": "திட்டமிடப்பட்டது",
+    "completed": "முடிந்தது",
+    "cancelled": "ரத்து செய்யப்பட்டது",
+    "noAppointments": "சந்திப்புகள் இல்லை"
+  },
+  "healthRecords": {
+    "title": "சுகாதார பதிவுகள்",
+    "uploadDocument": "ஆவணத்தைப் பதிவேற்று",
+    "viewTimeline": "காலவரிசையைப் பார்",
+    "noRecords": "சுகாதார பதிவுகள் இல்லை"
+  },
+  "prescriptions": {
+    "title": "எனது மருந்துச் சீட்டுகள்",
+    "viewPrescription": "மருந்துச் சீட்டைப் பார்",
+    "downloadPrescription": "மருந்துச் சீட்டைப் பதிவிறக்கு",
+    "noPrescriptions": "மருந்துச் சீட்டுகள் இல்லை"
+  },
+  "profile": {
+    "title": "எனது சுயவிவரம்",
+    "personalInfo": "தனிப்பட்ட தகவல்",
+    "contactInfo": "தொடர்பு தகவல்",
+    "languagePreference": "மொழி விருப்பம்",
+    "updateProfile": "சுயவிவரத்தைப் புதுப்பி"
+  },
+  "footer": {
+    "copyright": "© 2025 ஆரோக்ய கனெக்ட். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+    "privacy": "தனியுரிமைக் கொள்கை",
+    "terms": "சேவை விதிமுறைகள்",
+    "contact": "எங்களைத் தொடர்பு கொள்ளுங்கள்"
+  }
+}

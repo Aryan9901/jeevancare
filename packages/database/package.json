@@ -1,0 +1,39 @@
+{
+  "name": "@aarogya/database",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "setup": "ts-node src/scripts/setup.ts",
+    "setup:seed": "ts-node src/scripts/setup.ts --seed",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:migrate:prod": "prisma migrate deploy",
+    "prisma:studio": "prisma studio",
+    "prisma:seed": "ts-node src/seeds/index.ts",
+    "db:backup": "ts-node src/scripts/backup.ts",
+    "db:restore": "ts-node src/scripts/restore.ts",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "prisma": {
+    "seed": "ts-node src/seeds/index.ts"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.7.0",
+    "mongoose": "^8.0.3",
+    "ioredis": "^5.3.2",
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1"
+  },
+  "peerDependencies": {},
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/node": "^20.10.0",
+    "prisma": "^5.7.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}

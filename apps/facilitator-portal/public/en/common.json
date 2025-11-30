@@ -1,0 +1,156 @@
+{
+  "app": {
+    "name": "Aarogya Connect",
+    "tagline": "Connecting Rural Health with Urban Expertise"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "appointments": "Appointments",
+    "healthRecords": "Health Records",
+    "prescriptions": "Prescriptions",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Search",
+    "filter": "Filter",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "select": "Select",
+    "selectLanguage": "Select Language",
+    "language": "Language",
+    "date": "Date",
+    "time": "Time",
+    "status": "Status",
+    "actions": "Actions",
+    "noData": "No data available",
+    "comingSoon": "Coming Soon"
+  },
+  "dashboard": {
+    "title": "Facilitator Dashboard",
+    "welcomeBack": "Welcome back",
+    "appointmentsScheduled": "appointments scheduled for today",
+    "pendingTasks": "pending tasks",
+    "quickActions": "Quick Actions",
+    "todayAppointments": "Today's Appointments",
+    "patientsServedToday": "Patients Served Today",
+    "appointmentsToday": "Appointments Today",
+    "consultationsCompleted": "Consultations Completed",
+    "avgWaitTime": "Avg. Wait Time",
+    "noAppointmentsToday": "No appointments scheduled for today",
+    "checkBackLater": "Check back later for updates",
+    "allTasksCompleted": "All tasks completed!",
+    "greatJob": "Great job staying on top of things",
+    "viewAllAppointments": "View all appointments",
+    "viewAllTasks": "View all tasks",
+    "registerPatient": "Register Patient",
+    "registerPatientDesc": "Add a new patient to the system",
+    "bookAppointment": "Book Appointment",
+    "bookAppointmentDesc": "Schedule a consultation",
+    "symptomChecker": "Symptom Checker",
+    "symptomCheckerDesc": "Start AI symptom assessment",
+    "viewRecords": "View Records",
+    "viewRecordsDesc": "Access patient health records",
+    "start": "Start",
+    "join": "Join",
+    "markComplete": "Mark as complete",
+    "vsYesterday": "vs yesterday",
+    "vsLastWeek": "vs last week",
+    "improvement": "improvement",
+    "scheduled": "scheduled",
+    "overdue": "Overdue",
+    "priority": {
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    },
+    "taskTypes": {
+      "patientRegistration": "Patient Registration",
+      "consultationPrep": "Consultation Preparation",
+      "followUp": "Follow-up",
+      "documentUpload": "Document Upload"
+    }
+  },
+  "appointments": {
+    "title": "My Appointments",
+    "bookAppointment": "Book Appointment",
+    "scheduled": "Scheduled",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "noAppointments": "No appointments found"
+  },
+  "healthRecords": {
+    "title": "Health Records",
+    "uploadDocument": "Upload Document",
+    "viewTimeline": "View Timeline",
+    "noRecords": "No health records found"
+  },
+  "prescriptions": {
+    "title": "My Prescriptions",
+    "viewPrescription": "View Prescription",
+    "downloadPrescription": "Download Prescription",
+    "noPrescriptions": "No prescriptions found"
+  },
+  "profile": {
+    "title": "My Profile",
+    "personalInfo": "Personal Information",
+    "contactInfo": "Contact Information",
+    "languagePreference": "Language Preference",
+    "updateProfile": "Update Profile"
+  },
+  "footer": {
+    "copyright": "© 2025 Aarogya Connect. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us"
+  },
+  "symptomChecker": {
+    "title": "AI Symptom Checker",
+    "subtitle": "Answer questions about your symptoms to get a preliminary assessment",
+    "startAssessment": "Start Symptom Assessment",
+    "assessmentProgress": "Assessment Progress",
+    "typeResponse": "Type your response...",
+    "send": "Send",
+    "emergencyWarning": "MEDICAL EMERGENCY",
+    "emergencyMessage": "The symptoms described may indicate a medical emergency. Immediate medical attention is required.",
+    "seekAttention": "Seek Immediate Medical Attention",
+    "continueAssessment": "Continue Assessment",
+    "emergencyHotline": "Emergency Hotline",
+    "assessmentComplete": "Preliminary Assessment Complete",
+    "assessmentCompleteDesc": "Based on the symptoms described, here is our preliminary analysis",
+    "recommendedSpecialist": "Recommended Specialist",
+    "reportedSymptoms": "Reported Symptoms",
+    "preliminaryAssessment": "Preliminary Assessment",
+    "summaryForDoctor": "Summary for Doctor",
+    "confidence": "Confidence",
+    "disclaimer": "This is a preliminary assessment based on AI analysis. It is not a medical diagnosis. Please consult with a qualified healthcare professional for proper diagnosis and treatment.",
+    "bookAppointment": "Book Appointment",
+    "startNew": "Start New Assessment",
+    "severity": {
+      "mild": "Mild",
+      "moderate": "Moderate",
+      "severe": "Severe"
+    },
+    "patientInfo": {
+      "age": "Age",
+      "gender": "Gender",
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    }
+  }
+}

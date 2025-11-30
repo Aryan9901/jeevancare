@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "आरोग्य कनेक्ट",
+    "tagline": "ग्रामीण आरोग्य शहरी तज्ञांशी जोडणे"
+  },
+  "navigation": {
+    "dashboard": "डॅशबोर्ड",
+    "appointments": "भेटी",
+    "healthRecords": "आरोग्य नोंदी",
+    "prescriptions": "प्रिस्क्रिप्शन",
+    "profile": "प्रोफाइल",
+    "logout": "लॉगआउट"
+  },
+  "common": {
+    "welcome": "स्वागत आहे",
+    "loading": "लोड होत आहे...",
+    "error": "त्रुटी",
+    "success": "यश",
+    "save": "जतन करा",
+    "cancel": "रद्द करा",
+    "delete": "हटवा",
+    "edit": "संपादित करा",
+    "view": "पहा",
+    "download": "डाउनलोड करा",
+    "upload": "अपलोड करा",
+    "search": "शोधा",
+    "filter": "फिल्टर",
+    "close": "बंद करा",
+    "confirm": "पुष्टी करा",
+    "back": "मागे",
+    "next": "पुढे",
+    "submit": "सबमिट करा",
+    "select": "निवडा",
+    "selectLanguage": "भाषा निवडा",
+    "language": "भाषा",
+    "date": "तारीख",
+    "time": "वेळ",
+    "status": "स्थिती",
+    "actions": "क्रिया",
+    "noData": "डेटा उपलब्ध नाही",
+    "comingSoon": "लवकरच येत आहे"
+  },
+  "dashboard": {
+    "title": "रुग्ण डॅशबोर्ड",
+    "upcomingAppointments": "आगामी भेटी",
+    "recentConsultations": "अलीकडील सल्लामसलत",
+    "healthTips": "आरोग्य टिपा",
+    "quickActions": "जलद क्रिया"
+  },
+  "appointments": {
+    "title": "माझ्या भेटी",
+    "bookAppointment": "भेट बुक करा",
+    "scheduled": "नियोजित",
+    "completed": "पूर्ण",
+    "cancelled": "रद्द",
+    "noAppointments": "कोणत्याही भेटी आढळल्या नाहीत"
+  },
+  "healthRecords": {
+    "title": "आरोग्य नोंदी",
+    "uploadDocument": "दस्तऐवज अपलोड करा",
+    "viewTimeline": "टाइमलाइन पहा",
+    "noRecords": "कोणत्याही आरोग्य नोंदी आढळल्या नाहीत"
+  },
+  "prescriptions": {
+    "title": "माझे प्रिस्क्रिप्शन",
+    "viewPrescription": "प्रिस्क्रिप्शन पहा",
+    "downloadPrescription": "प्रिस्क्रिप्शन डाउनलोड करा",
+    "noPrescriptions": "कोणतेही प्रिस्क्रिप्शन आढळले नाहीत"
+  },
+  "profile": {
+    "title": "माझे प्रोफाइल",
+    "personalInfo": "वैयक्तिक माहिती",
+    "contactInfo": "संपर्क माहिती",
+    "languagePreference": "भाषा प्राधान्य",
+    "updateProfile": "प्रोफाइल अपडेट करा"
+  },
+  "footer": {
+    "copyright": "© 2025 आरोग्य कनेक्ट. सर्व हक्क राखीव.",
+    "privacy": "गोपनीयता धोरण",
+    "terms": "सेवा अटी",
+    "contact": "आमच्याशी संपर्क साधा"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "app": {
+    "name": "Aarogya Connect",
+    "tagline": "Connecting Rural Health with Urban Expertise"
+  },
+  "navigation": {
+    "dashboard": "Dashboard",
+    "appointments": "Appointments",
+    "healthRecords": "Health Records",
+    "prescriptions": "Prescriptions",
+    "profile": "Profile",
+    "logout": "Logout"
+  },
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "download": "Download",
+    "upload": "Upload",
+    "search": "Search",
+    "filter": "Filter",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "select": "Select",
+    "selectLanguage": "Select Language",
+    "language": "Language",
+    "date": "Date",
+    "time": "Time",
+    "status": "Status",
+    "actions": "Actions",
+    "noData": "No data available",
+    "comingSoon": "Coming Soon"
+  },
+  "dashboard": {
+    "title": "Patient Dashboard",
+    "upcomingAppointments": "Upcoming Appointments",
+    "recentConsultations": "Recent Consultations",
+    "healthTips": "Health Tips",
+    "quickActions": "Quick Actions"
+  },
+  "appointments": {
+    "title": "My Appointments",
+    "bookAppointment": "Book Appointment",
+    "scheduled": "Scheduled",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "noAppointments": "No appointments found"
+  },
+  "healthRecords": {
+    "title": "Health Records",
+    "uploadDocument": "Upload Document",
+    "viewTimeline": "View Timeline",
+    "noRecords": "No health records found"
+  },
+  "prescriptions": {
+    "title": "My Prescriptions",
+    "viewPrescription": "View Prescription",
+    "downloadPrescription": "Download Prescription",
+    "noPrescriptions": "No prescriptions found"
+  },
+  "profile": {
+    "title": "My Profile",
+    "personalInfo": "Personal Information",
+    "contactInfo": "Contact Information",
+    "languagePreference": "Language Preference",
+    "updateProfile": "Update Profile"
+  },
+  "footer": {
+    "copyright": "© 2025 Aarogya Connect. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "contact": "Contact Us"
+  }
+}
